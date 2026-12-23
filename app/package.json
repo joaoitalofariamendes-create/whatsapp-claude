@@ -1,0 +1,23 @@
+{
+  "name": "whatsapp-claude",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "WhatsApp no Claude: ler, buscar, enviar, áudio de voz e ligações",
+  "scripts": {
+    "start": "node ponte.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "baileys": "7.2.4",
+    "baileys-voip": "0.1.2",
+    "node-datachannel": "0.33.6",
+    "pino": "^10.4.0",
+    "qrcode": "^1.5.4",
+    "zod": "^3.25.76"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
